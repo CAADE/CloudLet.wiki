@@ -29,18 +29,18 @@ common CMP layer from the [CAADE](https://github.com/CAADE/Caade/blob/master/des
 a CloudletManager Service running that will help establish the federations between the clouds. Coordination between the
 Clouds in the Federation will be handled by a set of services that give the federation connectivity.
 
-![Image](Systems/System Architecture.png)
+![Image](Solution/Logical.png)
 
-* [Cloudlet Manager](SubSystem-Cloudlet%20Manager) -  Each Cloud Has a Cloudlet manager that becomes part of the Federation
-* [Federated Orchestrated Cloud](SubSystem-Federated%20Orchestrated%20Cloud) - Federated Orchestrated to schedule service requests acrosss multiple clouds
-* [Data Coordinator](SubSystem-Data%20Coordinator) - Coordinates data between Clouds
-* [Identity Management](SubSystem-Identity%20Management) - Manages Identity across multiple clouds
+* [Cloudlet Manager](SubSystem-Cloudlet-Manager) -  Each Cloud Has a Cloudlet manager that becomes part of the Federation
+* [Federated Orchestrated Cloud](SubSystem-Federated-Orchestrated-Cloud) - Federated Orchestrated to schedule service requests acrosss multiple clouds
+* [Data Coordinator](SubSystem-Data-Coordinator) - Coordinates data between Clouds
+* [Identity Management](SubSystem-Identity-Management) - Manages Identity across multiple clouds
 * [CIT](SubSystem-CIT) - Manages Securee keys in TPMs across multiple data centers.
 * [CMP](SubSystem-CMP) - Cloud Management Platform
 
 ## Process Architecture
 
-![Image](./Solution/Processs.png)
+![Image](Solution/Processs.png)
 
 ## Deployment model
 
@@ -48,7 +48,7 @@ The goal of the architecture is to connect multiple clouds together that are sca
 This could be physically as well as logically. There is the concept of a base Cloud that could offer multiple
 clouds and remote clouds named cloudlets.
 
-![Image](HighLevelComponent.png)
+![Image](Solution/Deployment.png)
 
 
 ## Trusted Cloudlets
@@ -58,13 +58,13 @@ with geo fencing technology using CIT.
 
 In this example Each cloud has a geo fenced data set that can be shared with other clouds but not all of the clouds.
 
-![Image](Trusted%20Cloudlet.png)
+![Image](Trusted-Cloudlet.png)
 
 ## Physical Architecture
 
 _Description_
 
-![Image](./Solution/Physical.png)
+![Image](Solution/Physical.png)
 
 _Systems_
 

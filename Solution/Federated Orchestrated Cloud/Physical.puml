@@ -1,6 +1,6 @@
 @startuml
 
-package Federated Orchestrated Cloud {
+package "Federated Orchestrated Cloud" {
 component component1
 component component2
 interface i1

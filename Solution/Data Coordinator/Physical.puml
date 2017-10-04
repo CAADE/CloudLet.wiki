@@ -1,6 +1,6 @@
 @startuml
 
-package Data Coordinator {
+package "Data Coordinator" {
 component component1
 component component2
 interface i1

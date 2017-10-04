@@ -1,6 +1,6 @@
 @startuml
 
-package  Federated Orchestrated Cloud {
+package "Federated Orchestrated Cloud" {
   cloud cloud1
   node node1
   artifact artifact1

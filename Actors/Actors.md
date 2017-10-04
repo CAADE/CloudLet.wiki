@@ -1,4 +1,4 @@
-# Actors of C3
+# Actors of Cloudlet
 
  * [Application Developer](Actor-ApplicationDeveloper)
  * [Stack Developer](Actor-OperationsManager)

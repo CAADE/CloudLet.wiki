@@ -1,6 +1,6 @@
 @startuml
 
-package Cloudlet Manager {
+package "Cloudlet Manager" {
 component component1
 component component2
 interface i1

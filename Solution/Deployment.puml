@@ -1,12 +1,29 @@
 @startuml
 
-package  foineul {
-  cloud cloud1
-  node node1
-  artifact artifact1
-  storage objectStore
-  database db1
-  folder folder1
+package "Base Cloud" #aaffff {
+SDI - [SDI Base]
+[SDI Base]
+[SDN Base]
+[Data Fabric]
+}
+
+package "Cloudlet 1" #aaffaa {
+CMP1 - [SDI Local 1]
+[SDI Local 1] --> [Federated SDN 1]
+[SDI Local 1] --> [SDS 1]
+[Federated SDN 1] -> [SDN Base]
+[SDS 1] -> [Data Fabric]
+CMP1 - [SDI]
+}
+
+package "Cloudlet 2 " #aaffaa {
+CMP2 - [SDI Local 2]
+[SDI Local 2] --> [Federated SDN 2]
+[SDI Local 2] --> [SDS 2]
+[Federated SDN 2] -> [SDN Base]
+[SDS 2] -> [Data Fabric]
+CMP2 - [SDI]
 }
 
 @enduml
+
