@@ -1,0 +1,13 @@
+@startuml
+
+package "CMP" {
+  interface "CMP" {
+  }
+}
+
+CLI ()-- "CMP"
+"REST API" ()-- "CMP"
+"Web Portal" ()-- "CMP"
+
+
+@enduml

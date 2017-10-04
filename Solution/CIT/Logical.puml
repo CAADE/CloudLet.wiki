@@ -1,0 +1,13 @@
+@startuml
+
+package "CIT" {
+  interface "CIT" {
+  }
+}
+
+CLI ()-- "CIT"
+"REST API" ()-- "CIT"
+"Web Portal" ()-- "CIT"
+
+
+@enduml
