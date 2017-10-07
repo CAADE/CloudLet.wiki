@@ -4,10 +4,10 @@ as in the [C3 Architecture](https://github.com/CAADE/C3/wiki)
 
 ## Use Cases
 
-* [Use Service](UseCase-Use-Service)
-* [Request Infrastructure](UseCase-Manage-Infrastructure)
+* [Use Service](UseCase-Use-Service) - Use a Service in the Federated Cloud
+* [Request Infrastructure](UseCase-Manage-Infrastructure) - Request Infrastructure in the Federated Cloud
 
-![Image](ApplicationDeveloper/UseCases.png)
+![Image](Actors/ApplicationDeveloper/UseCases.png)
 
 ## Activities
 
@@ -28,5 +28,3 @@ TBD
 ## Command Line Interface
 
 TBD
-
-# Application Developer

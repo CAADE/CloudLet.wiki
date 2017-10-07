@@ -13,11 +13,11 @@ managers and should be as transparent to the end user and developer as possible.
 
 ## High level Use Cases
 
-* [Register Cloudlet to Cloud](UseCases-Add-Cloudlet) - Register a Cloudlet to Cloud helps setup the federation of clouds.
-* [Update Local Policies](UseCases-Manage-Policies) - update policies that only apply to the local cloud not the whole federation.
-* [Update Federated Policies](UseCases-Manage-Policies) - update policies that propigate to all or part of the clouds in the federation
-* [Use Service](UseCases-Manage-Services) - Use a service in the federation. This could use a service in the local or one of the remote clouds.
-* [Register Service](UseCases-Manage-Services) - Register a service in the cloud federation.
+* [Register Cloudlet to Cloud](UseCase-Add-Cloudlet) - Register a Cloudlet to Cloud helps setup the federation of clouds.
+* [Update Local Policies](UseCase-Manage-Policies) - update policies that only apply to the local cloud not the whole federation.
+* [Update Federated Policies](UseCase-Manage-Policies) - update policies that propigate to all or part of the clouds in the federation
+* [Use Service](UseCase-Manage-Services) - Use a service in the federation. This could use a service in the local or one of the remote clouds.
+* [Register Service](UseCase-Manage-Services) - Register a service in the cloud federation.
 * [Request Infrastructure](UseCase-Manage-Infrastructure) - Request Infrastructure (Compute, Storage, or network) in the cloud federation.
 
 ![Image](UseCases/UseCases.png)
