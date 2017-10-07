@@ -6,7 +6,7 @@ The Identity Manager handles identity across multiple clouds.
 
 * 
 
-![Image](Solution/Identity Manager/UseCases.png)
+![Image](Solution/IdentityManager/UseCases.png)
 
 ## Actors
 
@@ -14,11 +14,11 @@ The Identity Manager handles identity across multiple clouds.
 
 * [Operations Manager](Actor-Operations-Manager)
 
-![Image](Solution/Identity Manager/UserInteraction.png)
+![Image](Solution/IdentityManager/UserInteraction.png)
 
 ### Uses
 
-* [Identity Manager](Solution/Identity Manager/SubSystem-Identity Manager)
+* [Identity Manager](Solution/IdentityManager/SubSystem-Identity-Manager)
 * 
 
 ## Interface
@@ -31,17 +31,17 @@ The Identity Manager handles identity across multiple clouds.
 
 *
 
-![Image](Solution/Identity Manager/Logical.png)
+![Image](Solution/IdentityManager/Logical.png)
 
 ## Activities and Flows 
 
-![Image](Solution/Identity Manager/Process.png)
+![Image](Solution/IdentityManager/Process.png)
 
 ## Deployment Architecture
 
-![Image](Solution/Identity Manager/Deployment.png)
+![Image](Solution/IdentityManager/Deployment.png)
 
 ## Physical Architecture
 
-![Image](Solution/Identity Manager/Physical.png)
+![Image](Solution/IdentityManager/Physical.png)
 

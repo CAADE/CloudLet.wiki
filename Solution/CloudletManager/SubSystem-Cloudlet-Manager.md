@@ -1,6 +1,4 @@
 # Cloudlet Manager
-
-# Cloudlet Manager
 The Cloudlet Manager is repsonsible for connecting a "Cloud" into the Cloud Federation. 
 Once the Cloud is connected to th Cloud Federation it will be known as a Cloudlet in that federation.
 
@@ -8,7 +6,7 @@ Once the Cloud is connected to th Cloud Federation it will be known as a Cloudle
 
 * 
 
-![Image](Solution/Cloudlet Manager/UseCases.png)
+![Image](Solution/CloudletManager/UseCases.png)
 
 ## Actors
 
@@ -16,11 +14,11 @@ Once the Cloud is connected to th Cloud Federation it will be known as a Cloudle
 
 * [Operations Manager](Actor-OperationsManager)
 
-![Image](Solution/Cloudlet Manager/UserInteraction.png)
+![Image](Solution/CloudletManager/UserInteraction.png)
 
 ### Uses
 
-* [SubSystem](Solution/Cloudlet Manager/SubSystem-Cloudlet Manager.md)
+* [SubSystem](Solution/CloudletManager/SubSystem-Cloudlet Manager.md)
 * 
 
 ## Interface
@@ -33,17 +31,17 @@ Once the Cloud is connected to th Cloud Federation it will be known as a Cloudle
 
 *
 
-![Image](Solution/Cloudlet Manager/Logical.png)
+![Image](Solution/CloudletManager/Logical.png)
 
 ## Activities and Flows 
 
-![Image](Solution/Cloudlet Manager/Process.png)
+![Image](Solution/CloudletManager/Process.png)
 
 ## Deployment Architecture
 
-![Image](Solution/Cloudlet Manager/Deployment.png)
+![Image](Solution/CloudletManager/Deployment.png)
 
 ## Physical Architecture
 
-![Image](Solution/Cloudlet Manager/Physical.png)
+![Image](Solution/CloudletManager/Physical.png)
 

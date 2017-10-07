@@ -16,7 +16,7 @@ rectangle "Cloudlet" {
 
 Ops --> RC1
 Ops --> ULP
-User --> RI
+User -> RI
 
 }
 

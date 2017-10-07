@@ -9,7 +9,7 @@ The FOC  should be the majority of the added integration required for the federa
 
 * 
 
-![Image](Solution/Federated Orchestrated Cloud/UseCases.png)
+![Image](Solution/FederatedOrchestratedCloud/UseCases.png)
 
 ## Actors
 
@@ -17,11 +17,11 @@ The FOC  should be the majority of the added integration required for the federa
 
 * [User](User)
 
-![Image](Solution/Federated Orchestrated Cloud/UserInteraction.png)
+![Image](Solution/FederatedOrchestratedCloud/UserInteraction.png)
 
 ### Uses
 
-* [SubSystem](Solution/Federated Orchestrated Cloud/SubSystem-Federated Orchestrated Cloud.md)
+* [SubSystem](Solution/FederatedOrchestratedCloud/SubSystem-Federated Orchestrated Cloud.md)
 * 
 
 ## Interface
@@ -47,17 +47,17 @@ The FOC  should be the majority of the added integration required for the federa
 
 *
 
-![Image](Solution/Federated Orchestrated Cloud/Logical.png)
+![Image](Solution/FederatedOrchestratedCloud/Logical.png)
 
 ## Activities and Flows 
 
-![Image](Solution/Federated Orchestrated Cloud/Process.png)
+![Image](Solution/FederatedOrchestratedCloud/Process.png)
 
 ## Deployment Architecture
 
-![Image](Solution/Federated Orchestrated Cloud/Deployment.png)
+![Image](Solution/FederatedOrchestratedCloud/Deployment.png)
 
 ## Physical Architecture
 
-![Image](Solution/Federated Orchestrated Cloud/Physical.png)
+![Image](Solution/FederatedOrchestratedCloud/Physical.png)
 
