@@ -7,23 +7,29 @@ Click here to see the base [Operation Manager Specification](https://github.com/
 
 ## Use Cases
 
-* [Add Cloudlet](UseCase-Add%20Cloudlet)
-* [Update Local Policies](UseCase-Update%20Local%20Policies)
-* [Update Federated Policies](UseCase-Update%20Federated%20Policies)
+* [Add Cloudlet](UseCase-AddCloudlet)
+* [Manage Cloudlet](UseCase-ManageCloutlet)
+* [Manage Infrastrcture](UseCase-ManageInfrastructure) - Manage both local and global federated infrastructure
+* [Manage Policies](UseCase-ManagePolicies) - Manage both local and global federated policies
 
-![Image](./Actors/OperationsManager/UseCases.png)
+![Image](Actors/OperationsManager/UseCases.png)
 
 ## Activities
 
-_description_
+The Operations Manager focuses on the management of the cloudlet federation and the establishment
+of the federation through adding cloudlets to the federation, adding policies to the federation,
+managing infrastructure and managing the cloudlets.
 
-![Image](./Actors/OperationsManager/Activity.png)
+![Image](Actors/OperationsManager/Activity.png)
 
 ## Workflow
 
-_description_
+Before the Cloudlet can be used the Cloudlet service needs to be installed for the C3 instance.
+Once it has been installed the cloudlet is registered with other cloudlets to form the federation.
+Once the federation has been formed the Operations Managaer can perform day to day operations,
+such as managing infrastructure and policies.
 
-![Image](./Actors/OperationsManager/Workflow.png)
+![Image](Actors/OperationsManager/Workflow.png)
 
 ## User Interface
 

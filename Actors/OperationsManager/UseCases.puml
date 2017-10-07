@@ -4,10 +4,15 @@ left to right direction
 
 :OperationsManager: as Actor
 
-rectangle "system.name" {
-    (Use Case) as U1
+rectangle "Cloudlet" #aaffaa {
+    (Manage Policies) as U1
+    (Manage Infrastructure) as U2
+    (Manage Cloudlet) as U3
+    (Add Cloudlet) as U4
 }
-
 Actor --> U1
+Actor --> U2
+Actor --> U3
+Actor --> U4
 
 @enduml

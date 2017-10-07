@@ -2,11 +2,15 @@
 
 
 partition "OperationsManager"  #cccccc {
-  (*) --> "Start Here"
+  (*) --> "Form a Cloudlet Federation"
 }
 
-partition "system.name" #ffaaaa {
-  "Start Here" --> "Here"
+partition "Cloudlet" #aaffaa {
+  "Form a Cloudlet Federation" --> "Add Cloudlet"
+  "Add Cloudlet" --> "Manage Cloudlets"
+  "Add Cloudlet" --> "Manage Infrastructure"
+  "Add Cloudlet" --> "Manage Policies"
 }
+
 
 @enduml

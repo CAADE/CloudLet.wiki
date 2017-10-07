@@ -1,20 +1,29 @@
 @startuml
 |OperationsManager|
 start
-|#ffffaa|system.name|
 fork
-:Create Application Stack;
-:Modify Application Stack;
-:Version Application Stack;
+:Install Cloudlet A;
+|#aaffff|Cloudlet A|
+:Register C3 A\nwith Cloudlet;
 fork again
-:Create Service Stack;
-:Modify Service Stack;
-:Version Service Stack;
-fork end
-|#aaffff|Application Manager|
-:Test Application Stack;
-:Create an Application;
-:Launch an Application in an environment;
-:Kill Application and Services;
-stop
+|OperationsManager|
+:Install Cloudlet B;
+|#aaffaa|Cloudlet B|
+:Register C3 B\nwith Cloudlet;
+end fork
+|OperationsManager|
+:Create Federation;
+|Cloudlet A|
+:Add Cloudlet;
+|Cloudlet B|
+:Register Cloudlet;
+|OperationsManager|
+:Update Global Policy;
+|Cloudlet A|
+:Manage Policies;
+|OperationsManager|
+:Day to Day Operations;
+|Cloudlet A|
+:Manage Infrastructure;
+
 @enduml
