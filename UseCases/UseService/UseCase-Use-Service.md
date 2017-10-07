@@ -1,14 +1,15 @@
 # Use Service
 
+The Application Developer Uses a Service from the local or global cloudlets.
 _Description_
 
 ## Actors
 
-* _Actors_
+* [Application Developer](Actor-ApplicationDeveloper)
 
 ## Activities
 
-![Image](./UseCases/Use Service/Activities.png)
+![Image](UseCases/UseService/Activities.png)
 
 * _Activities_
 

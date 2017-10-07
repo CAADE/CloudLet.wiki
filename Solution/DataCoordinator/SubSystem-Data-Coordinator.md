@@ -18,7 +18,7 @@ The Data Coordinator is responsible for moving data between the clouds.
 
 ### Uses
 
-* [Data Coordinator](SubSystem-Data-Coordinator.md)
+* [Data Coordinator](SubSystem-Data-Coordinator)
 * 
 
 ## Interface

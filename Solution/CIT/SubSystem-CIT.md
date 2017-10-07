@@ -18,14 +18,14 @@ The CIT is responsible for the managing of secure keys in the TPM.
 
 ### Uses
 
-* [SubSystem](Solution/CIT/SubSystem-CIT.md)
+* [SubSystem](SubSystem-CIT)
 * 
 
 ## Interface
 
 * CLI - Command Line Interface
-* REST-API - 
-* Portal - Web Portal
+* REST - REST API
+* Web - Web Portal
 
 ## Logical Artifacts
 

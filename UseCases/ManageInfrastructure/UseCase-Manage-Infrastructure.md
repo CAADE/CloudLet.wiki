@@ -1,14 +1,16 @@
 # Manage Infrastructure
 
-_Description_
+Operations Manager, Stack Developer and Application Developers manage infrastructure
+across the cloudlet infrastructure.
 
 ## Actors
-
-* _Actors_
+ * [Application Developer](Actor-ApplicationDeveloper)
+ * [Stack Developer](Actor-StackDeveloper)
+ * [Operations Engineer](Actor-OperationsManager)
 
 ## Activities
 
-![Image](./UseCases/Manage Infrastructure/Activities.png)
+![Image](UseCases/ManageInfrastructure/Activities.png)
 
 * _Activities_
 

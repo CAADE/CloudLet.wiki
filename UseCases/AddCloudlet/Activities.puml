@@ -1,9 +1,7 @@
 @startuml
-|actorName|
+|Operations Manager|
 start
-|#ffffaa|foineul|
-:activity1;
-|actor2|
-:activity2;
+|#ffffaa|Cloudlet|
+:Add Cloudlet;
 stop
 @enduml

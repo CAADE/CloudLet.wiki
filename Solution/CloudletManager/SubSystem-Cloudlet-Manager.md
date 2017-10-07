@@ -1,5 +1,5 @@
 # Cloudlet Manager
-The Cloudlet Manager is repsonsible for connecting a "Cloud" into the Cloud Federation. 
+The Cloudlet Manager is responsible for connecting a "Cloud" into the Cloud Federation. 
 Once the Cloud is connected to th Cloud Federation it will be known as a Cloudlet in that federation.
 
 ## Use Cases
@@ -18,14 +18,14 @@ Once the Cloud is connected to th Cloud Federation it will be known as a Cloudle
 
 ### Uses
 
-* [SubSystem](Solution/CloudletManager/SubSystem-Cloudlet Manager.md)
+* [SubSystem](SubSystem-CloudletManager)
 * 
 
 ## Interface
 
 * CLI - Command Line Interface
-* REST-API - 
-* Portal - Web Portal
+* REST - REST API
+* Web - Web Portal
 
 ## Logical Artifacts
 

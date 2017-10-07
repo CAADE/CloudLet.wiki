@@ -6,7 +6,7 @@
 
 left to right direction
 
-rectangle "Cloudlet" {
+rectangle "Cloudlet" #aaffaa {
 (Manage Cloudlet) as (RC1)
 (Manage Local Policies) as (ULP)
 (Manage Federated Policies) as (USP)
@@ -21,7 +21,7 @@ User -> RI
 }
 
 
-rectangle "Cloud" {
+rectangle "Cloud" #aaffff {
 (Add Cloudlet) as (AC1)
 (Manage Federated Policies ) as UCP
 (Use Service ) as USA

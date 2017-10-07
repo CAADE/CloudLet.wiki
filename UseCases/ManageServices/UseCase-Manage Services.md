@@ -1,14 +1,15 @@
 # Manage Services
 
-_Description_
+The Stack Developer manages the services across the cloudlet federation. 
+This includes local and global services.
 
 ## Actors
 
-* _Actors_
+* [Stack Developer](Actor-StackDeveloper)
 
 ## Activities
 
-![Image](./UseCases/Manage Services/Activities.png)
+![Image](UseCases/ManageServices/Activities.png)
 
 * _Activities_
 

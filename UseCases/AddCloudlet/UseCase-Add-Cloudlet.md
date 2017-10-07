@@ -1,16 +1,14 @@
 # Add Cloudlet
 
-_Description_
+Operations Manager add a cloudlet to the federation.
 
 ## Actors
 
-* _Actors_
+* [Operations Manager](Actor-OperationsManager)
 
 ## Activities
 
-![Image](./UseCases/Add Cloudlet/Activities.png)
-
-* _Activities_
+![Image](UseCases/AddCloudlet/Activities.png)
 
 ## Detail Scenarios
 

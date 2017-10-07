@@ -21,14 +21,14 @@ The FOC  should be the majority of the added integration required for the federa
 
 ### Uses
 
-* [SubSystem](Solution/FederatedOrchestratedCloud/SubSystem-Federated Orchestrated Cloud.md)
+* [SubSystem](SubSystem-Federated-Orchestrated-Cloud)
 * 
 
 ## Interface
 
 * CLI - Command Line Interface
-* REST - 
-* Web -
+* REST - REST API
+* Web - Web Portal
 
 ## Logical Artifacts
 

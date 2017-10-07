@@ -1,14 +1,14 @@
 # Manage Cloudlet
 
-_Description_
+The Operations Manager manages the cloudlet
 
 ## Actors
 
-* _Actors_
+* [Operations Manager](Actor-OperationsManager)
 
 ## Activities
 
-![Image](./UseCases/Manage Cloudlet/Activities.png)
+![Image](UseCases/ManageCloudlet/Activities.png)
 
 * _Activities_
 

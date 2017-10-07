@@ -1,14 +1,14 @@
 # Manage Policies
 
-_Description_
+The Operations Manager manages local and global policies for the different Cloudlets.
 
 ## Actors
 
-* _Actors_
+* [Operations Manager](Actor-OperationsManager)
 
 ## Activities
 
-![Image](./UseCases/Manage Policies/Activities.png)
+![Image](UseCases/ManagePolicies/Activities.png)
 
 * _Activities_
 

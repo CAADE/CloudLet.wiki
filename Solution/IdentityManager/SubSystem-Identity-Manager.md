@@ -18,14 +18,14 @@ The Identity Manager handles identity across multiple clouds.
 
 ### Uses
 
-* [Identity Manager](Solution/IdentityManager/SubSystem-Identity-Manager)
+* [Identity Manager](SubSystem-Identity-Manager)
 * 
 
 ## Interface
 
 * CLI - Command Line Interface
-* REST-API - 
-* Portal - Web Portal
+* REST - REST API
+* Web - Web Portal
 
 ## Logical Artifacts
 
