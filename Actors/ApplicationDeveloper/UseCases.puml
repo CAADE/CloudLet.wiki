@@ -4,18 +4,21 @@ left to right direction
 
 :ApplicationDeveloper: as Actor
 
-rectangle "Cloudlet" {
+rectangle "Cloudlet" #aaffaa{
     (Manage Services) as U1
+    (Use Service) as U3
     (Manage Infrastructure) as U2
 }
 
-rectangle "SDI" {
-  (Request Infrastructure) as U3
+rectangle "SDI" #cccccc {
+  (Request Infrastructure) as U4
 }
 
 Actor --> U1
 Actor --> U2
+Actor --> U3
 U1 -> U2
-U2 --> U3
+U2 --> U4
+U3 -> U1
 
 @enduml

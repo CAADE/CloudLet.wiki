@@ -2,12 +2,20 @@
 
 
 partition "ApplicationDeveloper"  #cccccc {
-  (*) --> "Work on Project"
+  (*) --> "Create new project"
+  "Create new project" --> "Use existing services"
+  "Create new project" --> "Develop new service"
+  "Develop new service" --> "Work on project"
+  "Work on project" --> "Deploy project"
 }
 
 partition "Cloudlet" #aaffff {
-  "Work on Project" --> "Manage Services"
-  "Work on Project" --> "Manage Infrastructure"
+  "Work on project" --> "Use service"
+  "Develop new service" --> "Manage Infrastructure"
+  "Develop new service" --> "Manage Services"
+  "Deploy project" --> "Manage Services"
+  "Use existing services" --> "Use service"
+  "Use existing services" --> "Work on project"
 }
 
 @enduml

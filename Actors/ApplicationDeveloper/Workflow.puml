@@ -1,20 +1,25 @@
 @startuml
-|ApplicationDeveloper|
+|#dddddd|ApplicationDeveloper|
 start
+:Create a project;
 |#ffffaa|Cloudlet|
-fork
-:Create Application Stack;
-:Modify Application Stack;
-:Version Application Stack;
-fork again
-:Create Service Stack;
-:Modify Service Stack;
-:Version Service Stack;
-fork end
-|#aaffff|Application Manager|
-:Test Application Stack;
-:Create an Application;
-:Launch an Application in an environment;
-:Kill Application and Services;
+:Find Services;
+|ApplicationDeveloper|
+if (service available) then (yes)
+    :Use current service;
+else (no)
+    :Create new service;
+    |Cloudlet|
+    :Manage Infrastructure;
+    :Manage Services;
+endif
+|ApplicationDeveloper|
+:Work on Project;
+|Cloudlet|
+:Use Services;
+|ApplicationDeveloper|
+:Deploy project;
+|#ffffaa|Cloudlet|
+:Use Services;
 stop
 @enduml
