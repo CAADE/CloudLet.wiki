@@ -1,10 +1,10 @@
 @startuml
 start
-  partition subsystem1 {
-    :first;
+  partition Cloudlet {
+    :Initialize;
     :seond;
   }
-  partition subsystem2 {
+  partition FederatedConnectivity {
     :third;
     :forth;
   }

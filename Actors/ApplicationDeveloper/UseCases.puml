@@ -4,10 +4,18 @@ left to right direction
 
 :ApplicationDeveloper: as Actor
 
-rectangle "system.name" {
-    (Use Case) as U1
+rectangle "Cloudlet" {
+    (Manage Services) as U1
+    (Manage Infrastructure) as U2
+}
+
+rectangle "SDI" {
+  (Request Infrastructure) as U3
 }
 
 Actor --> U1
+Actor --> U2
+U1 -> U2
+U2 --> U3
 
 @enduml

@@ -1,11 +1,12 @@
 @startuml
 
 package "Cloudlet Manager" {
-component component1
-component component2
-interface i1
-
+    component Manager
+    interface REST
+    interface Web
+    interface CLI
+    CLI -- Manager
+    REST -- Manager
+    Web -- Manager
 }
-i1 - component1
-component1 --> component2
 @enduml

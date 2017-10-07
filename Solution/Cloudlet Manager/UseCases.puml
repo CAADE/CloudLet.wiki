@@ -6,18 +6,17 @@ skinparam usecase {
   BackgroudnColor #ffffaa
   BackgroundColor<<Main>> #aaffff
 }
-actor :User: <<Person>>
-actor :SubSystem: <<Person>>
-
+actor :Operations Manager:
 
 rectangle "Cloudlet Manager" {
-UseCase UC1 <<Main>> as "Use Case1"
-UseCase UC2  as "Use Case2"
+UseCase UC1 <<Main>> as "Add Cloudlet"
+UseCase UC2  as "Manage Cloudlet"
 
 
-User --> UC1
 UC1 --> UC2
-UC2 --> SubSystem
 }
+
+:Operations Manager: --> UC1
+:Operations Manager: --> UC2
 
 @enduml

@@ -1,13 +1,13 @@
 @startuml
 
 package "Cloudlet Manager" {
-  interface "Cloudlet Manager" {
-  }
-}
+    interface "Cloudlet Manager" {
+    }
 
-CLI ()-- "Cloudlet Manager"
-"REST API" ()-- "Cloudlet Manager"
-"Web Portal" ()-- "Cloudlet Manager"
+    CLI ()-- "Cloudlet Manager"
+    REST ()-- "Cloudlet Manager"
+    Web ()-- "Cloudlet Manager"
+}
 
 
 @enduml

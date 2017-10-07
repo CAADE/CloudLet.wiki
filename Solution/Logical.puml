@@ -1,27 +1,21 @@
 @startuml
 
-package CloudLet #aaffaa {
-    class "Cloud Management Platform" {
+package CloudLet1 #aaffaa {
+    class " C3 " {
         Policy Based Scheduling
     }
-    class "SDI Platform Small" {
+    class " SDI " {
         VMWare
         OpenStack
     }
-    "Cloud Management Platform" -> "SDI Platform Small"
+    " C3 " -> " SDI "
 }
-note right
-What is the smallest size of the data for a cloudlet to:
-Authenticate all users in the cloud federation
-All other data required to run any job or at least start a job remotely.
-
-This should help answer the storage requirements for the Cloudlet.
-end note
 
 package "Federation Connectivity" #aaffff {
     package "CIT" #ffffff {
       note as N1
-      TXT Key Management
+      TXT
+      Key Management
       end note
     }
     package "Identity Manager" #ffffff {
@@ -46,22 +40,13 @@ package "Federation Connectivity" #aaffff {
 }
 
 
-package Cloud #ffaaaa {
-    class "SDI Platform"
-    class "CMP"
+package Cloudlet2 #ffaaaa {
+    class "SDI"
+    class "C3"
 }
 
-note right
-Where is data impacted:
-1. Data Latency?
-2. Does data Gravity have a big play
-3. What VMs do you want localized
-4. What images are required on the Remote Clouds
-5. Updates to Cloudlets.
-end note
-
-"Cloud Management Platform" -- "Federation Connectivity"
-"CMP" -- "Federation Connectivity"
+" C3 " -- "Federation Connectivity"
+"C3" -- "Federation Connectivity"
 
 @enduml
 

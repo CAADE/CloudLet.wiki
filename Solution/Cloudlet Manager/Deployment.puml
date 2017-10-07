@@ -1,12 +1,25 @@
 @startuml
 
 package  "Cloudlet Manager" {
-  cloud cloud1
-  node node1
-  artifact artifact1
-  storage objectStore
-  database db1
-  folder folder1
+    node CloudletManager {
+        database cloudletDB
+        component cloudlet
+        cloudlet - cloudletDB
+        CLI -- cloudlet
+        REST -- cloudlet : 3100
+        Web -- cloudlet
+    }
 }
+
+package FederatedConnectivity {
+}
+
+cloud PublicCloud {
+    interface C3
+}
+
+cloudlet -- C3 : 3000
+
+cloudlet -- FederatedConnectivity
 
 @enduml

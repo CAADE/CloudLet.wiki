@@ -1,29 +1,37 @@
+
 @startuml
+package Cloudlet #aaffff {
+    component C3
+    component CloudletManager
+    interface REST
+    interface CLI
+    interface Web
+}
+REST -- CloudletManager
+CLI -- CloudletManager
+Web -- CloudletManager
+CloudletManager -> C3
 
-package "Base Cloud" #aaffff {
-SDI - [SDI Base]
-[SDI Base]
-[SDN Base]
-[Data Fabric]
+package FederatedConnectivity #aaffaa {
+  component FederatedOrchestratedCloud
+  component DataCoordinator
+  component IdentityManagement
+  component SecurityManagement
 }
 
-package "Cloudlet 1" #aaffaa {
-CMP1 - [SDI Local 1]
-[SDI Local 1] --> [Federated SDN 1]
-[SDI Local 1] --> [SDS 1]
-[Federated SDN 1] -> [SDN Base]
-[SDS 1] -> [Data Fabric]
-CMP1 - [SDI]
+CloudletManager <--> FederatedOrchestratedCloud
+CloudletManager <--> DataCoordinator
+CloudletManager <--> IdentityManagement
+CloudletManager <--> SecurityManagement
+
+cloud PublicCloud {
 }
 
-package "Cloudlet 2 " #aaffaa {
-CMP2 - [SDI Local 2]
-[SDI Local 2] --> [Federated SDN 2]
-[SDI Local 2] --> [SDS 2]
-[Federated SDN 2] -> [SDN Base]
-[SDS 2] -> [Data Fabric]
-CMP2 - [SDI]
+cloud PrivateCloud {
 }
+
+C3 - PublicCloud
+C3 - PrivateCloud
 
 @enduml
 

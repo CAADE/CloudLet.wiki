@@ -1,6 +1,6 @@
 @startuml
 actor User
 
-User -> "Cloudlet Manager": UseCase
+User -> "Cloudlet Manager": Add Cloudlet
 
 @enduml

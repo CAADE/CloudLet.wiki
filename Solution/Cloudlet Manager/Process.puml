@@ -1,7 +1,6 @@
 @startuml
 
 partition "Cloudlet Manager" {
-
 }
 
 partition SubSystem  #cccccc {

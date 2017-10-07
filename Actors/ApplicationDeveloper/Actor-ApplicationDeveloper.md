@@ -4,8 +4,8 @@ as in the [C3 Architecture](https://github.com/CAADE/C3/wiki)
 
 ## Use Cases
 
-* [Use Service](UseCase-Use%20Service)
-* [Request Infrastructure](UseCase-Manage Infrastructure)
+* [Use Service](UseCase-Use-Service)
+* [Request Infrastructure](UseCase-Manage-Infrastructure)
 
 ![Image](ApplicationDeveloper/UseCases.png)
 

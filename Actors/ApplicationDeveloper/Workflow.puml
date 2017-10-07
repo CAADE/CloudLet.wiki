@@ -1,7 +1,7 @@
 @startuml
 |ApplicationDeveloper|
 start
-|#ffffaa|system.name|
+|#ffffaa|Cloudlet|
 fork
 :Create Application Stack;
 :Modify Application Stack;

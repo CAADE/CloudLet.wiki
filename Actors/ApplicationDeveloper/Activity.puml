@@ -2,11 +2,12 @@
 
 
 partition "ApplicationDeveloper"  #cccccc {
-  (*) --> "Start Here"
+  (*) --> "Work on Project"
 }
 
-partition "system.name" #ffaaaa {
-  "Start Here" --> "Here"
+partition "Cloudlet" #aaffff {
+  "Work on Project" --> "Manage Services"
+  "Work on Project" --> "Manage Infrastructure"
 }
 
 @enduml
