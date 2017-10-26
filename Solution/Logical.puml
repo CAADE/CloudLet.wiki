@@ -1,6 +1,7 @@
 @startuml
 
 package CloudLet1 #aaffaa {
+    class " Cloudlet Manager "
     class " C3 " {
         Policy Based Scheduling
     }
@@ -9,6 +10,7 @@ package CloudLet1 #aaffaa {
         OpenStack
     }
     " C3 " -> " SDI "
+    " Cloudlet Manager " -> " C3 "
 }
 
 package "Federation Connectivity" #aaffff {
@@ -43,10 +45,13 @@ package "Federation Connectivity" #aaffff {
 package Cloudlet2 #ffaaaa {
     class "SDI"
     class "C3"
+    class "Cloudlet Manager"
+    "C3" -> "SDI"
+    "Cloudlet Manager" -> "C3"
 }
 
-" C3 " -- "Federation Connectivity"
-"C3" -- "Federation Connectivity"
+" Cloudlet Manager " -- "Federation Connectivity"
+"Cloudlet Manager" -- "Federation Connectivity"
 
 @enduml
 

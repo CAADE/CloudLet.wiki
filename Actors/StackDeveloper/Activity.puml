@@ -2,10 +2,10 @@
 
 
 partition "StackDeveloper"  #cccccc {
-  (*) --> "Start Here"
+  (*) --> "Manage Stack"
 }
 
-partition "system.name" #ffaaaa {
+partition "Cloudlet" #aaffaa {
   "Start Here" --> "Here"
 }
 

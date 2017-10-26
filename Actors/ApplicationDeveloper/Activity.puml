@@ -17,5 +17,12 @@ partition "Cloudlet" #aaffff {
   "Use existing services" --> "Use service"
   "Use existing services" --> "Work on project"
 }
+partition "C3" #aaffaa {
+  "Manage Services" --> " Manage Services"
+  "Manage Infrastructure" --> " Manage Infrastructure"
+}
+partition "Remote Cloudlet" #ffaa44 {
+  "Manage Services" --> " Manage Services "
+}
 
 @enduml

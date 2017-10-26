@@ -7,19 +7,24 @@ Click here for the [Stack Developer Specification](https://github.com/CAADE/C3/w
 
 ## Use Cases
 
-* _UseCases_
+* [Manage Services](UseCase-ManageServices)
+* [Use Service](UseCase-UseService)
 
 ![Image](Actors/StackDeveloper/UseCases.png)
 
 ## Activities
 
-_description_
+All activities by the stack developer are proxies to the C3 Architecture.
+The Stack Developer is not a primary user of the Cloudlet. It is basically a passthru
+layer that allows the connection and then propigation of services and stacks to all of the 
+Clouds in the cloudlet.
 
 ![Image](Actors/StackDeveloper/Activity.png)
 
 ## Workflow
 
-_description_
+As the stack developer makes changes to services and application stacks those changes are propagated to
+remote cloudlets or to a centralized repository that all remote cloudlets can access.
 
 ![Image](Actors/StackDeveloper/Workflow.png)
 

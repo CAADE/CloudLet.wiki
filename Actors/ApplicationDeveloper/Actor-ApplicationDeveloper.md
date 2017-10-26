@@ -26,7 +26,7 @@ local or global in the federation.
 
 ## Workflow
 
-_description_
+Propagation of activities to the underlying C3 architecture is normal mode of operation. 
 
 ![Image](Actors/ApplicationDeveloper/Workflow.png)
 

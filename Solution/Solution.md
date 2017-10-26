@@ -1,6 +1,8 @@
 # Architectural Overview
 
-_Description_
+Cloudlets represent an architecture of federated cloud that have a CMP+Automation+PaaS+CloudOS bundle as described
+in the [Common Cloud Core](https://github.com/CAADE/C3/wiki) architecture. The architecture targets cloud operations
+managers and should be as transparent to the end user and developer as possible.
 
 ## [Users](Actors)
 
@@ -8,9 +10,6 @@ _Description_
  * [Operations Manager](Actor-OperationsManager)
  * [Stack Developer](Actor-StackDeveloper)
 
-## High level Use Cases
-
-* _UseCases_
 ## High level Use Cases
 
 * [Register Cloudlet to Cloud](UseCase-Add-Cloudlet) - Register a Cloudlet to Cloud helps setup the federation of clouds.
@@ -43,7 +42,12 @@ Where is data impacted:
 
 ![Image](Solution/Logical.png)
 
-_Systems_
+* [Cloudlet Manager](SubSystem-Cloudlet-Manager) -  Each Cloud Has a Cloudlet manager that becomes part of the Federation
+* [Federated Orchestrated Cloud](SubSystem-Federated-Orchestrated-Cloud) - Federated Orchestrated to schedule service requests acrosss multiple clouds
+* [Data Coordinator](SubSystem-Data-Coordinator) - Coordinates data between Clouds
+* [Identity Management](SubSystem-Identity-Management) - Manages Identity across multiple clouds
+* [CIT](SubSystem-CIT) - Manages Securee keys in TPMs across multiple data centers.
+* [Common Cloud Core](http://github.com/Caade/C3/wiki) - Common Cloud Core including a Cloud Management Platform
 
 ## Process Architecture
 
@@ -51,15 +55,8 @@ _Systems_
 
 ## Deployment model
 
-_Description_
-
 ![Image](Solution/Deployment.png)
 
 ## Physical Architecture
 
-_Description_
-
 ![Image](Solution/Physical.png)
-
-_Systems_
-

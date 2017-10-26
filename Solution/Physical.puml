@@ -7,7 +7,7 @@ SDI - [SDI Base]
 [Data Fabric]
 }
 
-package "Cloudlet 1" #aaffaa {
+cloud "Cloudlet 1" #aaffaa {
 [C3 1] - [SDI Local 1]
 [SDI Local 1] --> [Federated SDN 1]
 [SDI Local 1] --> [SDS 1]
@@ -16,7 +16,7 @@ package "Cloudlet 1" #aaffaa {
 [C3 1] - [SDI]
 }
 
-package "Cloudlet 2 " #aaffaa {
+cloud "Cloudlet 2 " #ffffaa {
 [C3 2] - [SDI Local 2]
 [SDI Local 2] --> [Federated SDN 2]
 [SDI Local 2] --> [SDS 2]

@@ -1,5 +1,6 @@
 
 @startuml
+
 package Cloudlet #aaffff {
     component C3
     component CloudletManager
@@ -7,10 +8,15 @@ package Cloudlet #aaffff {
     interface CLI
     interface Web
 }
+
+rectangle Ports {
+  80 .. Web
+  5433 .. REST
+}
 REST -- CloudletManager
 CLI -- CloudletManager
 Web -- CloudletManager
-CloudletManager -> C3
+CloudletManager -> C3 : 5432
 
 package FederatedConnectivity #aaffaa {
   component FederatedOrchestratedCloud
@@ -19,8 +25,8 @@ package FederatedConnectivity #aaffaa {
   component SecurityManagement
 }
 
-CloudletManager <--> FederatedOrchestratedCloud
-CloudletManager <--> DataCoordinator
+CloudletManager <--> FederatedOrchestratedCloud :5435
+CloudletManager <--> DataCoordinator : 5436
 CloudletManager <--> IdentityManagement
 CloudletManager <--> SecurityManagement
 
@@ -34,4 +40,3 @@ C3 - PublicCloud
 C3 - PrivateCloud
 
 @enduml
-

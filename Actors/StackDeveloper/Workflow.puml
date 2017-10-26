@@ -1,7 +1,9 @@
 @startuml
 |StackDeveloper|
 start
-|#ffffaa|system.name|
+|#aaffaa|Cloudlet|
+:proxy;
+|#ffffaa|C3|
 fork
 :Create Application Stack;
 :Modify Application Stack;
@@ -9,6 +11,9 @@ fork
 fork again
 :Create Service Stack;
 :Modify Service Stack;
+:Version Service Stack;
+:Propagate Service Stack;
+|#ffaa44|Remote Cloudlet|
 :Version Service Stack;
 fork end
 |#aaffff|Application Manager|

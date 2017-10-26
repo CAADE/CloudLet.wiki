@@ -7,8 +7,8 @@ Click here to see the base [Operation Manager Specification](https://github.com/
 
 ## Use Cases
 
-* [Add Cloudlet](UseCase-AddCloudlet)
-* [Manage Cloudlet](UseCase-ManageCloutlet)
+* [Add Cloudlet](UseCase-ManageCloudlet) - Add a Cloudlet to the Federation
+* [Manage Cloudlet](UseCase-ManageCloudlet) - Manage Cloudlets in the federation
 * [Manage Infrastrcture](UseCase-ManageInfrastructure) - Manage both local and global federated infrastructure
 * [Manage Policies](UseCase-ManagePolicies) - Manage both local and global federated policies
 

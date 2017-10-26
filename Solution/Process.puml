@@ -1,12 +1,36 @@
 @startuml
+|OperationsManager|
 start
-  partition Cloudlet {
-    :Initialize;
-    :seond;
-  }
-  partition FederatedConnectivity {
-    :third;
-    :forth;
-  }
+fork
+:Install Cloudlet A;
+|#aaffff|Cloudlet A|
+:Register C3 A\nwith Cloudlet;
+fork again
+|OperationsManager|
+:Install Cloudlet B;
+|#aaffaa|Cloudlet B|
+:Register C3 B\nwith Cloudlet;
+end fork
+|OperationsManager|
+:Create Federation;
+|Cloudlet A|
+:Add Cloudlet;
+|Cloudlet B|
+:Register Cloudlet;
+|OperationsManager|
+:Update Global Policy;
+|Cloudlet A|
+:Manage Policies;
+|Cloudlet B|
+:Manage Policies;
+|OperationsManager|
+|OperationsManager|
+:Day to Day Operations;
+|Cloudlet A|
+:Manage Infrastructure;
+|#ffaa44|C3|
+:Manage Infrastructure;
 stop
+
 @enduml
+
