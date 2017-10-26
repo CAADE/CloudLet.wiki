@@ -1,17 +1,21 @@
 @startuml
 
-partition "Cloudlet Manager" {
+partition "Operations Manager" #cccccc {
+    (*) --> "Install Cloudlet"
 }
 
-partition SubSystem  #cccccc {
-  (*) --> "Create Project"
-  --> "Write Code"
+partition "Cloudlet Manager" #ffffaa {
+    "Install Cloudlet" --> "Register Cloudlet"
+    "Register Cloudlet" --> "Manage Policy"
+    "Register Cloudlet" --> "Manage Service"
+    "Register Cloudlet" --> "Manage Application Stack"
 }
 
-partition "Cloudlet Manager" {
-  "Write Code" --> "Test Code"
-  "Test Code" --> "Deploy Code"
-  "Deploy Code" --> (*)
+partition "Federated Cloudlet" #aaffaa {
+    "Register Cloudlet" --> "Add Cloudlet"
+    "Manage Policy" --> "Manage Global Policy"
+    "Manage Service" --> "Propagate Change"
+    "Manage Application Stack" --> "Propagate Change"
 }
 
 @enduml

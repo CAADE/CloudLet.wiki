@@ -6,9 +6,12 @@ package  "Cloudlet Manager" {
         component cloudlet
         cloudlet - cloudletDB
         CLI -- cloudlet
-        REST -- cloudlet : 3100
+        REST -- cloudlet
         Web -- cloudlet
     }
+}
+rectangle Ports {
+  3100 .. REST
 }
 
 package FederatedConnectivity {

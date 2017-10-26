@@ -12,7 +12,6 @@ rectangle "Cloudlet Manager" {
 UseCase UC1 <<Main>> as "Add Cloudlet"
 UseCase UC2  as "Manage Cloudlet"
 
-
 UC1 --> UC2
 }
 
