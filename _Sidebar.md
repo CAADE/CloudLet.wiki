@@ -1,8 +1,0 @@
-[Home](Home)
-* [Actors](Actors)
-* [Use Cases](UseCases)
-* [Systems](Solution)
-  * [Cloudlet Manager](SubSystem-Cloudlet-Manager)
-  * [Data Coordinator](SubSystem-Data-Coordinator)
-  * [Federated Orchestrated Cloud](SubSystem-Federated-Orchestrated-Cloud)
-  * [Identity Manager](SubSystem-Identity-Manager)
