@@ -8,7 +8,7 @@ as in the [C3 Architecture](https://github.com/CAADE/C3/wiki)
 * [Manage Services](UseCase-Manage-Services) - Manage Services in the Federated Cloud
 * [Request Infrastructure](UseCase-Manage-Infrastructure) - Request Infrastructure in the Federated Cloud
 
-![Image](Actors/ApplicationDeveloper/UseCases.png)
+![Image](./Actors/ApplicationDeveloper/UseCases.png)
 
 ## Activities
 
@@ -22,13 +22,13 @@ cloudlet federation. They first need to request infrastructure to build the new 
 Then they build the service and then add it to the cloudlet federation. The service could be
 local or global in the federation.
 
-![Image](Actors/ApplicationDeveloper/Activity.png)
+![Image](./Actors/ApplicationDeveloper/Activity.png)
 
 ## Workflow
 
 Propagation of activities to the underlying C3 architecture is normal mode of operation. 
 
-![Image](Actors/ApplicationDeveloper/Workflow.png)
+![Image](./Actors/ApplicationDeveloper/Workflow.png)
 
 ## User Interface
 
